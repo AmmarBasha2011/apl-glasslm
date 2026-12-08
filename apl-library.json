@@ -1,0 +1,20 @@
+{
+  "name": "glasslm",
+  "package": "glasslm",
+  "version": "1.0.0",
+  "title": "مكتبة glasslm — مكتبة glasslm للغة APL للغة APL",
+  "description": "مكتبة glasslm للغة APL. كلمات عربية للغة APL تلف حزمة glasslm.",
+  "entry": "glasslm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "glasslm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "glasslm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-glasslm"
+}
